@@ -1,4 +1,5 @@
 <div align="center">
+  <img width="160" height="160" alt="AutoRAG 검색 캐릭터" src="images/logo.png" />
   <h1>AutoRAG Agent 검색 방식 비교 시험</h1>
   <p><strong>AutoRAG Agent 2.14.2의 로컬 검색(밀집·희소·하이브리드)을 같은 질문 12개로 비교한 기록입니다.</strong></p>
   <p>2026.11.25 · macOS · 모델 없는 검색(lite) 경로 · API 키 미사용</p>
