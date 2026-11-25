@@ -1,0 +1,4 @@
+vector	hit@1=3/12	hit@3=6/12	hit@5=9/12	MRR=0.406	6.0s	ranks=[2, None, 3, 1, 1, 4, 4, 5, None, 1, 3, None]
+sparse	hit@1=6/12	hit@3=10/12	hit@5=11/12	MRR=0.660	2.4s	ranks=[None, 1, 1, 1, 2, 3, 2, 1, 4, 1, 3, 1]
+hybrid	hit@1=4/12	hit@3=10/12	hit@5=12/12	MRR=0.593	9.1s	ranks=[2, 4, 1, 1, 1, 3, 2, 2, 5, 1, 3, 2]
+autorag-lite-retrieve(hybrid)	hit@1=4/12	hit@3=10/12	hit@5=11/12	MRR=0.572	23.8s	ranks=[2, None, 1, 1, 1, 3, 2, 2, 5, 1, 3, 2]

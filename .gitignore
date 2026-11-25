@@ -1,0 +1,8 @@
+node_modules/
+home/
+workspace/
+corpus/
+*.log
+.env
+.env.*
+*.bak
