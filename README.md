@@ -21,6 +21,12 @@
 
 ## ✨ 화면
 
+**▶ 내레이션 시연 영상 (44초, 목소리·배경음 포함)** 이미지를 누르면 영상이 열려요.
+
+[<img src="docs/demo/narrated-poster.jpg" width="640" alt="autorag-agent-retrieval-trial 내레이션 시연 영상 (클릭하면 재생)"/>](docs/demo/narrated.mp4)
+
+**GIF**
+
 <img alt="측정 기록 대조 데모" src="docs/demo/demo.gif" width="760" />
 
 질문 세트 → 맥에서 측정한 원본 출력 → 순위로 지표를 다시 계산해 README 표와 대조 → 조합별 결과 순서입니다. 색인·검색 자체는 맥의 로컬 모델이 필요해 녹화에는 저장된 측정 출력을 썼고, 대조 스크립트는 실제로 실행했습니다. [MP4](docs/demo/demo.mp4)
