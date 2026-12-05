@@ -1,0 +1,26 @@
+{
+"title": "autorag-agent-retrieval-trial · 검색 방식 비교 측정 기록 (밀집·희소·하이브리드)",
+"steps": [
+{
+"note": "질문 12개마다 정답 파일과 핵심어를 직접 지정",
+"cmd": "cd /home/user/autorag-agent-retrieval-trial && head -4 data/questions.tsv | cut -f1-3",
+"show": "head -4 data/questions.tsv"
+},
+{
+"note": "맥에서 측정한 원본 출력: 방식별 정답 순위(ranks)",
+"cmd": "cd /home/user/autorag-agent-retrieval-trial && cut -f1-5 results.txt",
+"show": "cut -f1-5 results.txt"
+},
+{
+"note": "순위로 hit@k·MRR을 다시 계산해 기록값·README 표와 대조",
+"cmd": "cd /home/user/autorag-agent-retrieval-trial && python3 -I verify_results.py",
+"show": "python3 -I verify_results.py"
+},
+{
+"note": "청크 크기 × 방식 × top-k: 5위 안 12/12 중 입력 토큰 최소는 1024·희소·top-5",
+"cmd": "cd /home/user/autorag-agent-retrieval-trial && awk -F'\\t' 'NR==1||$4==\"12/12\"' results-grid.txt | cut -f1-6 | sed 's/(question+chunks)//' | awk -F'\\t' '{printf \"%-6s %-7s %-5s %-6s %-6s %s\\n\",$1,$2,$3,$4,$5,$6}'",
+"show": "grep 12/12 results-grid.txt"
+}
+],
+"badge": "실측 기록 · 실제 실행 결과"
+}
